@@ -46,798 +46,798 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_769 = function() {
+(lib.CachedBmp_121 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1885 = function() {
+(lib.CachedBmp_268 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1884 = function() {
+(lib.CachedBmp_267 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_766 = function() {
+(lib.CachedBmp_118 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_765 = function() {
+(lib.CachedBmp_117 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1883 = function() {
+(lib.CachedBmp_266 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1882 = function() {
+(lib.CachedBmp_265 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_761 = function() {
+(lib.CachedBmp_206 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_760 = function() {
+(lib.CachedBmp_205 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1881 = function() {
+(lib.CachedBmp_264 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1880 = function() {
+(lib.CachedBmp_263 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_756 = function() {
+(lib.CachedBmp_108 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_755 = function() {
+(lib.CachedBmp_107 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1879 = function() {
+(lib.CachedBmp_262 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1878 = function() {
+(lib.CachedBmp_261 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_751 = function() {
+(lib.CachedBmp_103 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_750 = function() {
+(lib.CachedBmp_102 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1877 = function() {
+(lib.CachedBmp_260 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1876 = function() {
+(lib.CachedBmp_259 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1353 = function() {
+(lib.CachedBmp_98 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1352 = function() {
+(lib.CachedBmp_97 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1875 = function() {
+(lib.CachedBmp_258 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1874 = function() {
+(lib.CachedBmp_257 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_741 = function() {
+(lib.CachedBmp_93 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_740 = function() {
+(lib.CachedBmp_92 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(23);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1873 = function() {
+(lib.CachedBmp_256 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(24);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1872 = function() {
+(lib.CachedBmp_255 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(25);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_735 = function() {
+(lib.CachedBmp_87 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(26);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_734 = function() {
+(lib.CachedBmp_86 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(27);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_733 = function() {
+(lib.CachedBmp_85 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(28);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_732 = function() {
+(lib.CachedBmp_84 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(29);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_731 = function() {
+(lib.CachedBmp_83 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(30);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_730 = function() {
+(lib.CachedBmp_82 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(31);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_764 = function() {
+(lib.CachedBmp_116 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(32);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1871 = function() {
+(lib.CachedBmp_254 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(33);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1870 = function() {
+(lib.CachedBmp_253 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(34);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_736 = function() {
+(lib.CachedBmp_88 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(35);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_725 = function() {
+(lib.CachedBmp_77 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(36);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_724 = function() {
+(lib.CachedBmp_76 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(37);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_723 = function() {
+(lib.CachedBmp_75 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(38);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_722 = function() {
+(lib.CachedBmp_74 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(39);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_721 = function() {
+(lib.CachedBmp_73 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(40);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_720 = function() {
+(lib.CachedBmp_72 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(41);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_719 = function() {
+(lib.CachedBmp_71 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(42);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_718 = function() {
+(lib.CachedBmp_70 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(43);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_717 = function() {
+(lib.CachedBmp_69 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(44);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_716 = function() {
+(lib.CachedBmp_68 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(45);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_715 = function() {
+(lib.CachedBmp_67 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(46);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_714 = function() {
+(lib.CachedBmp_66 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(47);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_713 = function() {
+(lib.CachedBmp_65 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(48);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_712 = function() {
+(lib.CachedBmp_64 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(49);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_711 = function() {
+(lib.CachedBmp_63 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(50);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_710 = function() {
+(lib.CachedBmp_62 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(51);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_709 = function() {
+(lib.CachedBmp_61 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(52);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1869 = function() {
+(lib.CachedBmp_252 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_707 = function() {
+(lib.CachedBmp_59 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(53);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_706 = function() {
+(lib.CachedBmp_58 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_705 = function() {
+(lib.CachedBmp_57 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(54);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1868 = function() {
+(lib.CachedBmp_251 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_703 = function() {
+(lib.CachedBmp_55 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(55);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_702 = function() {
+(lib.CachedBmp_54 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_701 = function() {
+(lib.CachedBmp_53 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(56);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1867 = function() {
+(lib.CachedBmp_250 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_699 = function() {
+(lib.CachedBmp_51 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(57);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_698 = function() {
+(lib.CachedBmp_50 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_697 = function() {
+(lib.CachedBmp_49 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(58);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1866 = function() {
+(lib.CachedBmp_249 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_695 = function() {
+(lib.CachedBmp_47 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(59);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_694 = function() {
+(lib.CachedBmp_46 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_693 = function() {
+(lib.CachedBmp_45 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(60);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1865 = function() {
+(lib.CachedBmp_248 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(61);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_691 = function() {
+(lib.CachedBmp_43 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(62);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_690 = function() {
+(lib.CachedBmp_42 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(63);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_689 = function() {
+(lib.CachedBmp_41 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(64);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1864 = function() {
+(lib.CachedBmp_247 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(65);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_687 = function() {
+(lib.CachedBmp_39 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(66);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1863 = function() {
+(lib.CachedBmp_246 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(67);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_685 = function() {
+(lib.CachedBmp_37 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(68);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_684 = function() {
+(lib.CachedBmp_36 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(69);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_683 = function() {
+(lib.CachedBmp_35 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(70);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_682 = function() {
+(lib.CachedBmp_34 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(71);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_681 = function() {
+(lib.CachedBmp_33 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(72);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_680 = function() {
+(lib.CachedBmp_32 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(73);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_679 = function() {
+(lib.CachedBmp_31 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(74);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_678 = function() {
+(lib.CachedBmp_30 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(75);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_677 = function() {
+(lib.CachedBmp_29 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(76);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_676 = function() {
+(lib.CachedBmp_28 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(77);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_675 = function() {
+(lib.CachedBmp_27 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(78);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_674 = function() {
+(lib.CachedBmp_26 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(79);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_673 = function() {
+(lib.CachedBmp_25 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(80);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_672 = function() {
+(lib.CachedBmp_24 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(81);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_671 = function() {
+(lib.CachedBmp_23 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(82);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_670 = function() {
+(lib.CachedBmp_22 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(83);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_669 = function() {
+(lib.CachedBmp_21 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(84);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_668 = function() {
+(lib.CachedBmp_20 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(85);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1862 = function() {
+(lib.CachedBmp_245 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(86);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_666 = function() {
+(lib.CachedBmp_18 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(87);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1861 = function() {
+(lib.CachedBmp_244 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(88);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_664 = function() {
+(lib.CachedBmp_16 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(89);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1860 = function() {
+(lib.CachedBmp_243 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(90);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_662 = function() {
+(lib.CachedBmp_14 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(91);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1859 = function() {
+(lib.CachedBmp_242 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(92);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_660 = function() {
+(lib.CachedBmp_12 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(93);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1858 = function() {
+(lib.CachedBmp_241 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(94);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_658 = function() {
+(lib.CachedBmp_10 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(95);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_1857 = function() {
+(lib.CachedBmp_240 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(96);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_656 = function() {
+(lib.CachedBmp_8 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(97);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_655 = function() {
+(lib.CachedBmp_7 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(98);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_654 = function() {
+(lib.CachedBmp_6 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_653 = function() {
+(lib.CachedBmp_5 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_652 = function() {
+(lib.CachedBmp_4 = function() {
 	this.initialize(ss["index_atlas_2"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_651 = function() {
+(lib.CachedBmp_3 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(99);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_650 = function() {
+(lib.CachedBmp_2 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(100);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_649 = function() {
+(lib.CachedBmp_1 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(101);
 }).prototype = p = new cjs.Sprite();
@@ -1197,7 +1197,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_769();
+	this.instance = new lib.CachedBmp_121();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1244,7 +1244,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_734();
+	this.instance = new lib.CachedBmp_86();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1267,7 +1267,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_733();
+	this.instance = new lib.CachedBmp_85();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1290,7 +1290,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_732();
+	this.instance = new lib.CachedBmp_84();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1313,7 +1313,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_731();
+	this.instance = new lib.CachedBmp_83();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1424,7 +1424,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_730();
+	this.instance = new lib.CachedBmp_82();
 	this.instance.setTransform(-0.5,-0.5,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1469,7 +1469,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_714();
+	this.instance = new lib.CachedBmp_66();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1492,7 +1492,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_713();
+	this.instance = new lib.CachedBmp_65();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1515,7 +1515,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_712();
+	this.instance = new lib.CachedBmp_64();
 	this.instance.setTransform(0,0,0.2466,0.2466);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1634,7 +1634,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_673();
+	this.instance = new lib.CachedBmp_25();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1663,7 +1663,7 @@ if (reversed == null) { reversed = false; }
 	mask.setTransform(5.0967,5.575);
 
 	// Layer_3
-	this.instance = new lib.CachedBmp_672();
+	this.instance = new lib.CachedBmp_24();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance];
@@ -1697,7 +1697,7 @@ if (reversed == null) { reversed = false; }
 	mask.setTransform(3.7783,4.225);
 
 	// Layer_3
-	this.instance = new lib.CachedBmp_671();
+	this.instance = new lib.CachedBmp_23();
 	this.instance.setTransform(0,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance];
@@ -1753,7 +1753,7 @@ if (reversed == null) { reversed = false; }
 	mask_1.setTransform(5.0967,5.575);
 
 	// Layer_3
-	this.instance_1 = new lib.CachedBmp_670();
+	this.instance_1 = new lib.CachedBmp_22();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance_1];
@@ -1787,7 +1787,7 @@ if (reversed == null) { reversed = false; }
 	mask_2.setTransform(3.7783,4.225);
 
 	// Layer_3
-	this.instance_1 = new lib.CachedBmp_669();
+	this.instance_1 = new lib.CachedBmp_21();
 	this.instance_1.setTransform(0,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance_1];
@@ -2478,7 +2478,7 @@ if (reversed == null) { reversed = false; }
 	mask_2.setTransform(9.8013,10.75);
 
 	// Layer_3
-	this.instance_2 = new lib.CachedBmp_656();
+	this.instance_2 = new lib.CachedBmp_8();
 	this.instance_2.setTransform(1.45,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance_2];
@@ -2512,7 +2512,7 @@ if (reversed == null) { reversed = false; }
 	mask_22.setTransform(7.2853,8.125);
 
 	// Layer_3
-	this.instance_20 = new lib.CachedBmp_655();
+	this.instance_20 = new lib.CachedBmp_7();
 	this.instance_20.setTransform(0,0,0.5,0.5);
 
 	var maskedShapeInstanceList = [this.instance_20];
@@ -2698,22 +2698,22 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_1885();
+	this.instance = new lib.CachedBmp_268();
 	this.instance.setTransform(213.2,6.3,0.5,0.5);
 
 	this.instance_1 = new lib.ClipGroup_0_2();
 	this.instance_1.setTransform(223.5,18.05,1,1,0,0,0,10.4,9.5);
 
-	this.instance_2 = new lib.CachedBmp_1884();
+	this.instance_2 = new lib.CachedBmp_267();
 	this.instance_2.setTransform(202.45,24.5,0.5,0.5);
 
 	this.instance_3 = new lib.ClipGroup_22();
 	this.instance_3.setTransform(214.55,35.25,1,1,0,0,0,7.2,8.2);
 
-	this.instance_4 = new lib.CachedBmp_766();
+	this.instance_4 = new lib.CachedBmp_118();
 	this.instance_4.setTransform(190.7,-0.95,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_765();
+	this.instance_5 = new lib.CachedBmp_117();
 	this.instance_5.setTransform(0,26.6,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -2926,163 +2926,163 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(180).call(this.frame_180).wait(119).call(this.frame_299).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_764();
+	this.instance = new lib.CachedBmp_116();
 	this.instance.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_1873();
+	this.instance_1 = new lib.CachedBmp_256();
 	this.instance_1.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_2 = new lib.ClipGroup_0_1();
 	this.instance_2.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_3 = new lib.CachedBmp_1872();
+	this.instance_3 = new lib.CachedBmp_255();
 	this.instance_3.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_4 = new lib.ClipGroup_2();
 	this.instance_4.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_5 = new lib.CachedBmp_736();
+	this.instance_5 = new lib.CachedBmp_88();
 	this.instance_5.setTransform(65.9,0,0.5,0.5);
 
 	this.instance_6 = new lib.ClipGroup_3();
 	this.instance_6.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_7 = new lib.CachedBmp_735();
+	this.instance_7 = new lib.CachedBmp_87();
 	this.instance_7.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_7},{t:this.instance_6},{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},299).wait(1));
 
 	// flash0_ai
-	this.instance_8 = new lib.CachedBmp_764();
+	this.instance_8 = new lib.CachedBmp_116();
 	this.instance_8.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_9 = new lib.CachedBmp_1875();
+	this.instance_9 = new lib.CachedBmp_258();
 	this.instance_9.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_10 = new lib.ClipGroup_0_1();
 	this.instance_10.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_11 = new lib.CachedBmp_1874();
+	this.instance_11 = new lib.CachedBmp_257();
 	this.instance_11.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_12 = new lib.ClipGroup_2();
 	this.instance_12.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_13 = new lib.CachedBmp_741();
+	this.instance_13 = new lib.CachedBmp_93();
 	this.instance_13.setTransform(56.1,0,0.5,0.5);
 
 	this.instance_14 = new lib.ClipGroup_3();
 	this.instance_14.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_15 = new lib.CachedBmp_740();
+	this.instance_15 = new lib.CachedBmp_92();
 	this.instance_15.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_15},{t:this.instance_14},{t:this.instance_13},{t:this.instance_12},{t:this.instance_11},{t:this.instance_10},{t:this.instance_9},{t:this.instance_8}]},240).to({state:[]},59).wait(1));
 
 	// flash0_ai
-	this.instance_16 = new lib.CachedBmp_764();
+	this.instance_16 = new lib.CachedBmp_116();
 	this.instance_16.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_17 = new lib.CachedBmp_1877();
+	this.instance_17 = new lib.CachedBmp_260();
 	this.instance_17.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_18 = new lib.ClipGroup_0_1();
 	this.instance_18.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_19 = new lib.CachedBmp_1876();
+	this.instance_19 = new lib.CachedBmp_259();
 	this.instance_19.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_20 = new lib.ClipGroup_2();
 	this.instance_20.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_21 = new lib.CachedBmp_1353();
+	this.instance_21 = new lib.CachedBmp_98();
 	this.instance_21.setTransform(42.75,0,0.5,0.5);
 
 	this.instance_22 = new lib.ClipGroup_3();
 	this.instance_22.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_23 = new lib.CachedBmp_1352();
+	this.instance_23 = new lib.CachedBmp_97();
 	this.instance_23.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_23},{t:this.instance_22},{t:this.instance_21},{t:this.instance_20},{t:this.instance_19},{t:this.instance_18},{t:this.instance_17},{t:this.instance_16}]},180).to({state:[]},60).to({state:[]},1).wait(59));
 
 	// flash0_ai
-	this.instance_24 = new lib.CachedBmp_764();
+	this.instance_24 = new lib.CachedBmp_116();
 	this.instance_24.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_25 = new lib.CachedBmp_1879();
+	this.instance_25 = new lib.CachedBmp_262();
 	this.instance_25.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_26 = new lib.ClipGroup_0_1();
 	this.instance_26.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_27 = new lib.CachedBmp_1878();
+	this.instance_27 = new lib.CachedBmp_261();
 	this.instance_27.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_28 = new lib.ClipGroup_2();
 	this.instance_28.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_29 = new lib.CachedBmp_751();
+	this.instance_29 = new lib.CachedBmp_103();
 	this.instance_29.setTransform(29.35,0,0.5,0.5);
 
 	this.instance_30 = new lib.ClipGroup_3();
 	this.instance_30.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_31 = new lib.CachedBmp_750();
+	this.instance_31 = new lib.CachedBmp_102();
 	this.instance_31.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_31},{t:this.instance_30},{t:this.instance_29},{t:this.instance_28},{t:this.instance_27},{t:this.instance_26},{t:this.instance_25},{t:this.instance_24}]},120).to({state:[]},60).to({state:[]},3).wait(117));
 
 	// flash0_ai
-	this.instance_32 = new lib.CachedBmp_764();
+	this.instance_32 = new lib.CachedBmp_116();
 	this.instance_32.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_33 = new lib.CachedBmp_1881();
+	this.instance_33 = new lib.CachedBmp_264();
 	this.instance_33.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_34 = new lib.ClipGroup_0_1();
 	this.instance_34.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_35 = new lib.CachedBmp_1880();
+	this.instance_35 = new lib.CachedBmp_263();
 	this.instance_35.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_36 = new lib.ClipGroup_2();
 	this.instance_36.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_37 = new lib.CachedBmp_756();
+	this.instance_37 = new lib.CachedBmp_108();
 	this.instance_37.setTransform(16,0,0.5,0.5);
 
 	this.instance_38 = new lib.ClipGroup_3();
 	this.instance_38.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_39 = new lib.CachedBmp_755();
+	this.instance_39 = new lib.CachedBmp_107();
 	this.instance_39.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_39},{t:this.instance_38},{t:this.instance_37},{t:this.instance_36},{t:this.instance_35},{t:this.instance_34},{t:this.instance_33},{t:this.instance_32}]},60).to({state:[]},61).wait(179));
 
 	// flash0_ai
-	this.instance_40 = new lib.CachedBmp_764();
+	this.instance_40 = new lib.CachedBmp_116();
 	this.instance_40.setTransform(78.4,14.05,0.5,0.5);
 
-	this.instance_41 = new lib.CachedBmp_1883();
+	this.instance_41 = new lib.CachedBmp_266();
 	this.instance_41.setTransform(77.55,3.8,0.5,0.5);
 
 	this.instance_42 = new lib.ClipGroup_0_1();
 	this.instance_42.setTransform(82.5,9.85,1,1,0,0,0,5,4.9);
 
-	this.instance_43 = new lib.CachedBmp_1882();
+	this.instance_43 = new lib.CachedBmp_265();
 	this.instance_43.setTransform(72,14.05,0.5,0.5);
 
 	this.instance_44 = new lib.ClipGroup_2();
 	this.instance_44.setTransform(78.35,18.75,1,1,0,0,0,3.8,4.2);
 
-	this.instance_45 = new lib.CachedBmp_761();
+	this.instance_45 = new lib.CachedBmp_206();
 	this.instance_45.setTransform(4.05,0,0.5,0.5);
 
 	this.instance_46 = new lib.ClipGroup_3();
 	this.instance_46.setTransform(37.55,14.25,1,1,0,0,0,34.5,8.2);
 
-	this.instance_47 = new lib.CachedBmp_760();
+	this.instance_47 = new lib.CachedBmp_205();
 	this.instance_47.setTransform(0,2.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_47},{t:this.instance_46},{t:this.instance_45},{t:this.instance_44},{t:this.instance_43},{t:this.instance_42},{t:this.instance_41},{t:this.instance_40}]}).to({state:[]},60).to({state:[]},61).wait(179));
@@ -3129,22 +3129,22 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_764();
+	this.instance = new lib.CachedBmp_116();
 	this.instance.setTransform(12,13.55,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_1871();
+	this.instance_1 = new lib.CachedBmp_254();
 	this.instance_1.setTransform(11.15,3.3,0.5,0.5);
 
 	this.instance_2 = new lib.ClipGroup_0();
 	this.instance_2.setTransform(16.1,9.35,1,1,0,0,0,5,4.9);
 
-	this.instance_3 = new lib.CachedBmp_1870();
+	this.instance_3 = new lib.CachedBmp_253();
 	this.instance_3.setTransform(5.6,13.55,0.5,0.5);
 
 	this.instance_4 = new lib.ClipGroup();
 	this.instance_4.setTransform(11.95,18.25,1,1,0,0,0,3.8,4.2);
 
-	this.instance_5 = new lib.CachedBmp_736();
+	this.instance_5 = new lib.CachedBmp_88();
 	this.instance_5.setTransform(-0.5,-0.5,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -3181,19 +3181,19 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(163).to({startPosition:0},0).to({rotation:720},22).wait(101));
 
 	// Layer_9
-	this.instance_1 = new lib.CachedBmp_715();
+	this.instance_1 = new lib.CachedBmp_67();
 	this.instance_1.setTransform(213.8,2.05,0.5,0.5);
 
-	this.instance_2 = new lib.CachedBmp_716();
+	this.instance_2 = new lib.CachedBmp_68();
 	this.instance_2.setTransform(213.8,2.05,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_717();
+	this.instance_3 = new lib.CachedBmp_69();
 	this.instance_3.setTransform(213.8,2.05,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_718();
+	this.instance_4 = new lib.CachedBmp_70();
 	this.instance_4.setTransform(213.8,2.05,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_719();
+	this.instance_5 = new lib.CachedBmp_71();
 	this.instance_5.setTransform(213.8,2.05,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1}]}).to({state:[{t:this.instance_2}]},201).to({state:[{t:this.instance_3}]},6).to({state:[{t:this.instance_4}]},6).to({state:[{t:this.instance_5}]},6).wait(67));
@@ -3213,25 +3213,25 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(64).to({startPosition:0},0).to({rotation:720},22).wait(200));
 
 	// Layer_4
-	this.instance_8 = new lib.CachedBmp_720();
+	this.instance_8 = new lib.CachedBmp_72();
 	this.instance_8.setTransform(118.15,5.55,0.5,0.5);
 
-	this.instance_9 = new lib.CachedBmp_721();
+	this.instance_9 = new lib.CachedBmp_73();
 	this.instance_9.setTransform(118.15,5.55,0.5,0.5);
 
-	this.instance_10 = new lib.CachedBmp_722();
+	this.instance_10 = new lib.CachedBmp_74();
 	this.instance_10.setTransform(130.1,5.55,0.5,0.5);
 
-	this.instance_11 = new lib.CachedBmp_723();
+	this.instance_11 = new lib.CachedBmp_75();
 	this.instance_11.setTransform(143.45,5.55,0.5,0.5);
 
-	this.instance_12 = new lib.CachedBmp_724();
+	this.instance_12 = new lib.CachedBmp_76();
 	this.instance_12.setTransform(156.85,5.55,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_8}]}).to({state:[{t:this.instance_9}]},100).to({state:[{t:this.instance_10}]},5).to({state:[{t:this.instance_11}]},5).to({state:[{t:this.instance_12}]},5).wait(171));
 
 	// Layer_1
-	this.instance_13 = new lib.CachedBmp_725();
+	this.instance_13 = new lib.CachedBmp_77();
 	this.instance_13.setTransform(114.1,2.05,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_13).wait(286));
@@ -3394,7 +3394,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(mask_1).to({graphics:null,x:0,y:0}).wait(19).to({graphics:mask_1_graphics_19,x:626.5,y:140.55}).wait(1).to({graphics:mask_1_graphics_20,x:613.025,y:140.55}).wait(1).to({graphics:mask_1_graphics_21,x:599.55,y:140.55}).wait(1).to({graphics:mask_1_graphics_22,x:586.1,y:140.55}).wait(1).to({graphics:mask_1_graphics_23,x:572.625,y:140.55}).wait(1).to({graphics:mask_1_graphics_24,x:559.15,y:140.55}).wait(1).to({graphics:mask_1_graphics_25,x:545.675,y:140.55}).wait(1).to({graphics:mask_1_graphics_26,x:532.225,y:140.55}).wait(1).to({graphics:mask_1_graphics_27,x:518.75,y:140.55}).wait(1).to({graphics:mask_1_graphics_28,x:505.3,y:140.55}).wait(1).to({graphics:mask_1_graphics_29,x:491.825,y:140.55}).wait(1).to({graphics:mask_1_graphics_30,x:478.35,y:140.55}).wait(1).to({graphics:mask_1_graphics_31,x:464.9,y:140.55}).wait(1).to({graphics:mask_1_graphics_32,x:451.425,y:140.55}).wait(1).to({graphics:mask_1_graphics_33,x:437.95,y:140.55}).wait(1).to({graphics:mask_1_graphics_34,x:424.475,y:140.55}).wait(1).to({graphics:mask_1_graphics_35,x:411.025,y:140.55}).wait(1).to({graphics:mask_1_graphics_36,x:397.55,y:140.55}).wait(1).to({graphics:mask_1_graphics_37,x:384.075,y:140.55}).wait(26));
 
 	// Layer_1
-	this.instance_3 = new lib.CachedBmp_710();
+	this.instance_3 = new lib.CachedBmp_62();
 	this.instance_3.setTransform(78.5,121.7,0.5,0.5);
 	this.instance_3._off = true;
 
@@ -3430,7 +3430,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(mask_2).to({graphics:null,x:0,y:0}).wait(37).to({graphics:mask_2_graphics_37,x:549.5,y:171.8}).wait(1).to({graphics:mask_2_graphics_38,x:536.675,y:171.8}).wait(1).to({graphics:mask_2_graphics_39,x:523.85,y:171.8}).wait(1).to({graphics:mask_2_graphics_40,x:511.025,y:171.8}).wait(1).to({graphics:mask_2_graphics_41,x:498.2,y:171.8}).wait(1).to({graphics:mask_2_graphics_42,x:485.375,y:171.8}).wait(1).to({graphics:mask_2_graphics_43,x:472.55,y:171.8}).wait(1).to({graphics:mask_2_graphics_44,x:459.725,y:171.8}).wait(1).to({graphics:mask_2_graphics_45,x:446.9,y:171.8}).wait(1).to({graphics:mask_2_graphics_46,x:434.05,y:171.8}).wait(1).to({graphics:mask_2_graphics_47,x:421.225,y:171.8}).wait(1).to({graphics:mask_2_graphics_48,x:408.4,y:171.8}).wait(1).to({graphics:mask_2_graphics_49,x:395.575,y:171.8}).wait(1).to({graphics:mask_2_graphics_50,x:382.75,y:171.8}).wait(1).to({graphics:mask_2_graphics_51,x:369.925,y:171.8}).wait(1).to({graphics:mask_2_graphics_52,x:357.1,y:171.8}).wait(1).to({graphics:mask_2_graphics_53,x:344.275,y:171.8}).wait(10));
 
 	// Layer_5
-	this.instance_4 = new lib.CachedBmp_711();
+	this.instance_4 = new lib.CachedBmp_63();
 	this.instance_4.setTransform(112.95,155.2,0.5,0.5);
 	this.instance_4._off = true;
 
@@ -3580,43 +3580,43 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1).call(this.frame_3).wait(1).call(this.frame_4).wait(1).call(this.frame_5).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_675();
+	this.instance = new lib.CachedBmp_27();
 	this.instance.setTransform(3.95,-0.5,0.5,0.5);
 
 	this.instance_1 = new lib.ClipGroup_1();
 	this.instance_1.setTransform(37.65,13.6,1,1,0,0,0,33.7,8.1);
 
-	this.instance_2 = new lib.CachedBmp_674();
+	this.instance_2 = new lib.CachedBmp_26();
 	this.instance_2.setTransform(0,2.05,0.5,0.5);
 
-	this.instance_3 = new lib.CachedBmp_677();
+	this.instance_3 = new lib.CachedBmp_29();
 	this.instance_3.setTransform(16.6,-0.5,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_676();
+	this.instance_4 = new lib.CachedBmp_28();
 	this.instance_4.setTransform(0,2.05,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_679();
+	this.instance_5 = new lib.CachedBmp_31();
 	this.instance_5.setTransform(29.6,-0.5,0.5,0.5);
 
-	this.instance_6 = new lib.CachedBmp_678();
+	this.instance_6 = new lib.CachedBmp_30();
 	this.instance_6.setTransform(0,2.05,0.5,0.5);
 
-	this.instance_7 = new lib.CachedBmp_681();
+	this.instance_7 = new lib.CachedBmp_33();
 	this.instance_7.setTransform(42.65,-0.5,0.5,0.5);
 
-	this.instance_8 = new lib.CachedBmp_680();
+	this.instance_8 = new lib.CachedBmp_32();
 	this.instance_8.setTransform(0,2.05,0.5,0.5);
 
-	this.instance_9 = new lib.CachedBmp_683();
+	this.instance_9 = new lib.CachedBmp_35();
 	this.instance_9.setTransform(55.65,-0.5,0.5,0.5);
 
-	this.instance_10 = new lib.CachedBmp_682();
+	this.instance_10 = new lib.CachedBmp_34();
 	this.instance_10.setTransform(0,2.05,0.5,0.5);
 
-	this.instance_11 = new lib.CachedBmp_685();
+	this.instance_11 = new lib.CachedBmp_37();
 	this.instance_11.setTransform(65.2,-0.5,0.5,0.5);
 
-	this.instance_12 = new lib.CachedBmp_684();
+	this.instance_12 = new lib.CachedBmp_36();
 	this.instance_12.setTransform(0,2.05,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).to({state:[{t:this.instance_4},{t:this.instance_1},{t:this.instance_3}]},1).to({state:[{t:this.instance_6},{t:this.instance_1},{t:this.instance_5}]},1).to({state:[{t:this.instance_8},{t:this.instance_1},{t:this.instance_7}]},1).to({state:[{t:this.instance_10},{t:this.instance_1},{t:this.instance_9}]},1).to({state:[{t:this.instance_12},{t:this.instance_1},{t:this.instance_11}]},1).wait(1));
@@ -3639,13 +3639,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_668();
+	this.instance = new lib.CachedBmp_20();
 	this.instance.setTransform(33.45,144.4,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_4();
 	this.instance_1.setTransform(69.9,103.9,1,1,0,0,0,69.9,103.9);
 
-	this.instance_2 = new lib.CachedBmp_1862();
+	this.instance_2 = new lib.CachedBmp_245();
 	this.instance_2.setTransform(18.9,33.35,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -3667,13 +3667,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance_3 = new lib.CachedBmp_666();
+	this.instance_3 = new lib.CachedBmp_18();
 	this.instance_3.setTransform(43.45,146.25,0.3333,0.3333);
 
 	this.instance_4 = new lib.ClipGroup_6();
 	this.instance_4.setTransform(73.4,109,1,1,0,0,0,73.4,109);
 
-	this.instance_5 = new lib.CachedBmp_1861();
+	this.instance_5 = new lib.CachedBmp_244();
 	this.instance_5.setTransform(22.55,34.7,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.instance_3}]}).wait(1));
@@ -3695,13 +3695,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance_6 = new lib.CachedBmp_664();
+	this.instance_6 = new lib.CachedBmp_16();
 	this.instance_6.setTransform(45.9,143.45,0.3333,0.3333);
 
 	this.instance_7 = new lib.ClipGroup_8();
 	this.instance_7.setTransform(71.3,106,1,1,0,0,0,71.3,106);
 
-	this.instance_8 = new lib.CachedBmp_1860();
+	this.instance_8 = new lib.CachedBmp_243();
 	this.instance_8.setTransform(22.75,29.15,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_8},{t:this.instance_7},{t:this.instance_6}]}).wait(1));
@@ -3723,13 +3723,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance_9 = new lib.CachedBmp_662();
+	this.instance_9 = new lib.CachedBmp_14();
 	this.instance_9.setTransform(27.85,149,0.3333,0.3333);
 
 	this.instance_10 = new lib.ClipGroup_10();
 	this.instance_10.setTransform(57.6,85.5,1,1,0,0,0,57.6,85.5);
 
-	this.instance_11 = new lib.CachedBmp_1859();
+	this.instance_11 = new lib.CachedBmp_242();
 	this.instance_11.setTransform(6.8,34.7,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_11},{t:this.instance_10},{t:this.instance_9}]}).wait(1));
@@ -3751,13 +3751,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance_12 = new lib.CachedBmp_660();
+	this.instance_12 = new lib.CachedBmp_12();
 	this.instance_12.setTransform(31,149,0.3333,0.3333);
 
 	this.instance_13 = new lib.ClipGroup_12();
 	this.instance_13.setTransform(54.9,81.6,1,1,0,0,0,54.9,81.6);
 
-	this.instance_14 = new lib.CachedBmp_1858();
+	this.instance_14 = new lib.CachedBmp_241();
 	this.instance_14.setTransform(7,34.7,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_14},{t:this.instance_13},{t:this.instance_12}]}).wait(1));
@@ -3779,13 +3779,13 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance_15 = new lib.CachedBmp_658();
+	this.instance_15 = new lib.CachedBmp_10();
 	this.instance_15.setTransform(52.9,148.4,0.3333,0.3333);
 
 	this.instance_16 = new lib.ClipGroup_14();
 	this.instance_16.setTransform(78.9,117.2,1,1,0,0,0,78.9,117.2);
 
-	this.instance_17 = new lib.CachedBmp_1857();
+	this.instance_17 = new lib.CachedBmp_240();
 	this.instance_17.setTransform(28.5,34.7,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_17},{t:this.instance_16},{t:this.instance_15}]}).wait(1));
@@ -3876,13 +3876,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_707();
+	this.instance = new lib.CachedBmp_59();
 	this.instance.setTransform(14.85,134.65,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_5();
 	this.instance_1.setTransform(51.25,94.1,1,1,0,0,0,69.8,103.8);
 
-	this.instance_2 = new lib.CachedBmp_706();
+	this.instance_2 = new lib.CachedBmp_58();
 	this.instance_2.setTransform(0.3,23.6,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group();
@@ -3892,13 +3892,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_709();
+	this.instance_4 = new lib.CachedBmp_61();
 	this.instance_4.setTransform(14.5,135.35,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_16();
 	this.instance_5.setTransform(50.9,94.8,1,1,0,0,0,69.8,103.8);
 
-	this.instance_6 = new lib.CachedBmp_1869();
+	this.instance_6 = new lib.CachedBmp_252();
 	this.instance_6.setTransform(0,24.3,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -3935,13 +3935,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_703();
+	this.instance = new lib.CachedBmp_55();
 	this.instance.setTransform(20.25,135.2,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_7();
 	this.instance_1.setTransform(50.1,97.95,1,1,0,0,0,73.3,109);
 
-	this.instance_2 = new lib.CachedBmp_702();
+	this.instance_2 = new lib.CachedBmp_54();
 	this.instance_2.setTransform(-0.6,23.65,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group_1();
@@ -3951,13 +3951,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_705();
+	this.instance_4 = new lib.CachedBmp_57();
 	this.instance_4.setTransform(20.9,135.9,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_17();
 	this.instance_5.setTransform(50.75,98.65,1,1,0,0,0,73.3,109);
 
-	this.instance_6 = new lib.CachedBmp_1868();
+	this.instance_6 = new lib.CachedBmp_251();
 	this.instance_6.setTransform(0,24.35,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -3994,13 +3994,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_699();
+	this.instance = new lib.CachedBmp_51();
 	this.instance.setTransform(23.4,135.7,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_9();
 	this.instance_1.setTransform(48.75,98.2,1,1,0,0,0,71.2,105.9);
 
-	this.instance_2 = new lib.CachedBmp_698();
+	this.instance_2 = new lib.CachedBmp_50();
 	this.instance_2.setTransform(0.25,21.4,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group_2();
@@ -4010,13 +4010,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_701();
+	this.instance_4 = new lib.CachedBmp_53();
 	this.instance_4.setTransform(23.1,136.15,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_18();
 	this.instance_5.setTransform(48.45,98.65,1,1,0,0,0,71.2,105.9);
 
-	this.instance_6 = new lib.CachedBmp_1867();
+	this.instance_6 = new lib.CachedBmp_250();
 	this.instance_6.setTransform(0,21.85,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -4053,13 +4053,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_695();
+	this.instance = new lib.CachedBmp_47();
 	this.instance.setTransform(21.3,137.9,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_11();
 	this.instance_1.setTransform(51,74.45,1,1,0,0,0,57.5,85.5);
 
-	this.instance_2 = new lib.CachedBmp_694();
+	this.instance_2 = new lib.CachedBmp_46();
 	this.instance_2.setTransform(0.25,23.6,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group_3();
@@ -4069,13 +4069,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_697();
+	this.instance_4 = new lib.CachedBmp_49();
 	this.instance_4.setTransform(21,138.6,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_19();
 	this.instance_5.setTransform(50.7,75.15,1,1,0,0,0,57.5,85.5);
 
-	this.instance_6 = new lib.CachedBmp_1866();
+	this.instance_6 = new lib.CachedBmp_249();
 	this.instance_6.setTransform(0,24.3,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -4112,13 +4112,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_691();
+	this.instance = new lib.CachedBmp_43();
 	this.instance.setTransform(24.05,138.05,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_13();
 	this.instance_1.setTransform(47.95,70.55,1,1,0,0,0,54.9,81.5);
 
-	this.instance_2 = new lib.CachedBmp_690();
+	this.instance_2 = new lib.CachedBmp_42();
 	this.instance_2.setTransform(0.05,23.75,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group_4();
@@ -4128,13 +4128,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_693();
+	this.instance_4 = new lib.CachedBmp_45();
 	this.instance_4.setTransform(24,138.65,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_20();
 	this.instance_5.setTransform(47.9,71.15,1,1,0,0,0,54.9,81.5);
 
-	this.instance_6 = new lib.CachedBmp_1865();
+	this.instance_6 = new lib.CachedBmp_248();
 	this.instance_6.setTransform(0,24.35,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -4171,13 +4171,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(1));
 
 	// flash0_ai
-	this.instance = new lib.CachedBmp_687();
+	this.instance = new lib.CachedBmp_39();
 	this.instance.setTransform(23.9,138.4,0.3333,0.3333);
 
 	this.instance_1 = new lib.ClipGroup_15();
 	this.instance_1.setTransform(49.85,107.25,1,1,0,0,0,78.8,117.2);
 
-	this.instance_2 = new lib.CachedBmp_1863();
+	this.instance_2 = new lib.CachedBmp_246();
 	this.instance_2.setTransform(-0.4,24.7,0.3333,0.3333);
 
 	this.instance_3 = new lib.Group_5();
@@ -4187,13 +4187,13 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]},1).to({state:[{t:this.instance_3}]},1).wait(1));
 
 	// Layer_1
-	this.instance_4 = new lib.CachedBmp_689();
+	this.instance_4 = new lib.CachedBmp_41();
 	this.instance_4.setTransform(24.35,138,0.3333,0.3333);
 
 	this.instance_5 = new lib.ClipGroup_21();
 	this.instance_5.setTransform(50.3,106.85,1,1,0,0,0,78.8,117.2);
 
-	this.instance_6 = new lib.CachedBmp_1864();
+	this.instance_6 = new lib.CachedBmp_247();
 	this.instance_6.setTransform(0,24.3,0.3333,0.3333);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_6},{t:this.instance_5},{t:this.instance_4}]}).to({state:[]},1).wait(2));
@@ -4476,9 +4476,11 @@ if (reversed == null) { reversed = false; }
 		function checkKing2(){
 				kings.forEach((king)=>{	
 				king.addEventListener('click', ()=>{	
-					gameStage.timer.gotoAndStop(1)	
+					//gameStage.timer.gotoAndStop(1)	
 					PlaySfx("click")			
 					if(currentKing.name ===king.name){
+		
+						gameStage.timer.gotoAndStop(1)
 						handleCorrectAnswer2()
 						king.gotoAndStop(1)
 						kings.forEach((king, index)=>{
@@ -4524,12 +4526,17 @@ if (reversed == null) { reversed = false; }
 		//	createjs.Sound.play("wrong-answer")	
 		
 			//PlaySfx("wrong-answer")
-			if (usedQuestions === 15 || wrongAnswers == 5) {		
+			if (wrongAnswers == 5) {		
 				countScore(gameStage)		
 				return
 		      }
 		  
-			if(wrongCountPerQuestion == 2){
+		  if(wrongCountPerQuestion == 2){
+		
+			  if (usedQuestions === 15 ) {		
+				countScore(gameStage)		
+				return
+		      }
 				gameStage.dim.visible = true
 				gameStage.modals.gotoAndStop("wrong")						
 				wrongCountPerQuestion = 0
@@ -4683,7 +4690,7 @@ if (reversed == null) { reversed = false; }
 	this.hin.lineHeight = 35;
 	this.hin.lineWidth = 294;
 	this.hin.parent = this;
-	this.hin.setTransform(511.45,206.9);
+	this.hin.setTransform(512,206.9);
 
 	this.ach = new cjs.Text("أسست الأسرة الثالثة", "28px 'Noto Sans Arabic'", "#474747");
 	this.ach.name = "ach";
@@ -4691,13 +4698,13 @@ if (reversed == null) { reversed = false; }
 	this.ach.lineHeight = 63;
 	this.ach.lineWidth = 444;
 	this.ach.parent = this;
-	this.ach.setTransform(510.15,156.3);
+	this.ach.setTransform(512,156.3);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.ach},{t:this.hin}]},2).to({state:[]},1).to({state:[]},3).wait(1));
 
 	// Isolation_Mode
-	this.instance_1 = new lib.CachedBmp_649();
-	this.instance_1.setTransform(281.9,140.8,0.5,0.5);
+	this.instance_1 = new lib.CachedBmp_1();
+	this.instance_1.setTransform(282.05,140.8,0.5,0.5);
 
 	this.hint_bg = new lib.Symbol57("synched",0);
 	this.hint_bg.name = "hint_bg";
@@ -4727,7 +4734,7 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.start_btn}]}).to({state:[]},1).to({state:[{t:this.retake_btn}]},2).to({state:[]},3).wait(1));
 
 	// logo
-	this.instance_2 = new lib.CachedBmp_650();
+	this.instance_2 = new lib.CachedBmp_2();
 	this.instance_2.setTransform(50.85,28.45,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_2).to({_off:true},6).wait(1));
@@ -4749,16 +4756,16 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this.lives).wait(2).to({_off:false},0).to({_off:true},1).wait(4));
 
 	// txt
-	this.instance_3 = new lib.CachedBmp_651();
-	this.instance_3.setTransform(425.95,64.15,0.5,0.5);
+	this.instance_3 = new lib.CachedBmp_3();
+	this.instance_3.setTransform(409.95,64.15,0.5,0.5);
 
-	this.instance_4 = new lib.CachedBmp_652();
+	this.instance_4 = new lib.CachedBmp_4();
 	this.instance_4.setTransform(148.8,151.8,0.5,0.5);
 
-	this.instance_5 = new lib.CachedBmp_653();
+	this.instance_5 = new lib.CachedBmp_5();
 	this.instance_5.setTransform(148.8,151.8,0.5,0.5);
 
-	this.instance_6 = new lib.CachedBmp_654();
+	this.instance_6 = new lib.CachedBmp_6();
 	this.instance_6.setTransform(148.8,151.8,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance_3}]},2).to({state:[{t:this.instance_4}]},1).to({state:[{t:this.instance_5}]},1).to({state:[{t:this.instance_6}]},1).to({state:[]},1).wait(1));
@@ -4822,26 +4829,26 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/index_atlas_1.png?1754484578406", id:"index_atlas_1"},
-		{src:"images/index_atlas_2.png?1754484578406", id:"index_atlas_2"},
-		{src:"images/index_atlas_3.png?1754484578406", id:"index_atlas_3"},
-		{src:"images/index_atlas_4.png?1754484578407", id:"index_atlas_4"},
-		{src:"images/index_atlas_5.png?1754484578407", id:"index_atlas_5"},
-		{src:"images/index_atlas_6.png?1754484578407", id:"index_atlas_6"},
-		{src:"images/index_atlas_7.png?1754484578407", id:"index_atlas_7"},
-		{src:"images/index_atlas_8.png?1754484578407", id:"index_atlas_8"},
-		{src:"images/index_atlas_9.png?1754484578407", id:"index_atlas_9"},
-		{src:"images/index_atlas_10.png?1754484578407", id:"index_atlas_10"},
-		{src:"images/index_atlas_11.png?1754484578407", id:"index_atlas_11"},
-		{src:"images/index_atlas_12.png?1754484578407", id:"index_atlas_12"},
-		{src:"images/index_atlas_13.png?1754484578407", id:"index_atlas_13"},
-		{src:"images/index_atlas_14.png?1754484578407", id:"index_atlas_14"},
-		{src:"images/index_atlas_15.png?1754484578407", id:"index_atlas_15"},
-		{src:"images/index_atlas_16.png?1754484578407", id:"index_atlas_16"},
-		{src:"images/index_atlas_17.png?1754484578407", id:"index_atlas_17"},
-		{src:"images/index_atlas_18.png?1754484578407", id:"index_atlas_18"},
-		{src:"images/index_atlas_19.png?1754484578408", id:"index_atlas_19"},
-		{src:"images/index_atlas_20.png?1754484578408", id:"index_atlas_20"}
+		{src:"images/index_atlas_1.png?1754901456725", id:"index_atlas_1"},
+		{src:"images/index_atlas_2.png?1754901456725", id:"index_atlas_2"},
+		{src:"images/index_atlas_3.png?1754901456725", id:"index_atlas_3"},
+		{src:"images/index_atlas_4.png?1754901456725", id:"index_atlas_4"},
+		{src:"images/index_atlas_5.png?1754901456725", id:"index_atlas_5"},
+		{src:"images/index_atlas_6.png?1754901456725", id:"index_atlas_6"},
+		{src:"images/index_atlas_7.png?1754901456725", id:"index_atlas_7"},
+		{src:"images/index_atlas_8.png?1754901456725", id:"index_atlas_8"},
+		{src:"images/index_atlas_9.png?1754901456726", id:"index_atlas_9"},
+		{src:"images/index_atlas_10.png?1754901456726", id:"index_atlas_10"},
+		{src:"images/index_atlas_11.png?1754901456726", id:"index_atlas_11"},
+		{src:"images/index_atlas_12.png?1754901456726", id:"index_atlas_12"},
+		{src:"images/index_atlas_13.png?1754901456726", id:"index_atlas_13"},
+		{src:"images/index_atlas_14.png?1754901456726", id:"index_atlas_14"},
+		{src:"images/index_atlas_15.png?1754901456726", id:"index_atlas_15"},
+		{src:"images/index_atlas_16.png?1754901456726", id:"index_atlas_16"},
+		{src:"images/index_atlas_17.png?1754901456726", id:"index_atlas_17"},
+		{src:"images/index_atlas_18.png?1754901456726", id:"index_atlas_18"},
+		{src:"images/index_atlas_19.png?1754901456726", id:"index_atlas_19"},
+		{src:"images/index_atlas_20.png?1754901456726", id:"index_atlas_20"}
 	],
 	preloads: []
 };
